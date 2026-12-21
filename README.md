@@ -3,7 +3,7 @@
 ### Manisha Gangadevi
 Full-Stack + AI/ML Engineer · Final-year CSE (AI & ML) · Hyderabad, India
 
-**[Portfolio](https://manishagangadevi-portfolio.vercel.app)** · **[Resume](https://drive.google.com/file/d/1mlI1_bPdFcf60ObfkskdRZO0q0Otlhl4/view?usp=sharing)** · **[LinkedIn](https://www.linkedin.com/in/manisha223685/)**
+**[Portfolio](https://manishagangadevi-portfolio.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/manisha223685/)**
 
 </div>
 
